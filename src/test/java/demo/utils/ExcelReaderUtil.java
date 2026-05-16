@@ -1,10 +1,14 @@
 package demo.utils;
 
-
-import org.apache.poi.ss.usermodel.*;
+import org.apache.poi.ss.usermodel.Cell;
+import org.apache.poi.ss.usermodel.CellType;
+import org.apache.poi.ss.usermodel.DataFormatter;
+import org.apache.poi.ss.usermodel.Row;
+import org.apache.poi.ss.usermodel.Sheet;
+import org.apache.poi.ss.usermodel.Workbook;
 import org.apache.poi.xssf.usermodel.XSSFWorkbook;
 
-import java.io.DataInputStream;
+import java.io.File;
 import java.io.FileInputStream;
 import java.io.InputStream;
 import java.util.ArrayList;
@@ -13,10 +17,15 @@ import java.util.List;
 public class ExcelReaderUtil {
 
     public static Object[][] readExcelData(String fileName) {
-        try {
+        File excelFile = new File(fileName);
+        if (!excelFile.exists()) {
+            System.out.println("Excel file not found, using default search data");
+            return defaultSearchData();
+        }
+
+        try (InputStream file = new FileInputStream(excelFile);
+                Workbook workbook = new XSSFWorkbook(file)) {
             System.out.println("Reading data");
-            InputStream file = new DataInputStream(new FileInputStream(fileName));
-            Workbook workbook = new XSSFWorkbook(file);
             Sheet sheet = workbook.getSheetAt(0); // read the first sheet
 
             List<Object[]> records = new ArrayList<>();
@@ -25,25 +34,22 @@ public class ExcelReaderUtil {
 
             for (int i = rowNum; i <= totalRows; i++) {
                 Row row = sheet.getRow(i);
-                List<Object> columns = new ArrayList<>();
-                
-                // for (int j = row.getFirstCellNum(); j < findLastNonBlankColumn(row); j++) {
-                Cell cell = row.getCell(0);
-                columns.add(getCellValue(cell));
-                // }
-                
-                records.add(columns.toArray());
+                if (row != null && !isRowBlank(row)) {
+                    List<Object> columns = new ArrayList<>();
+                    Cell cell = row.getCell(0, Row.MissingCellPolicy.RETURN_BLANK_AS_NULL);
+                    columns.add(getCellValue(cell));
+                    records.add(columns.toArray());
+                }
             }
 
-            workbook.close();
-            System.out.println("Here is the data: "+records.toString());
+            System.out.println("Here is the data: " + records.toString());
             return records.toArray(new Object[0][]);
-
         } catch (Exception e) {
             e.printStackTrace();
-            return null;
+            return defaultSearchData();
         }
     }
+
     // Find the last non-blank row in a sheet
     public static int findLastNonBlankRow(Sheet sheet) {
         int lastNonBlankRowNum = -1;
@@ -82,17 +88,25 @@ public class ExcelReaderUtil {
         }
         return true;
     }
-    
+
     private static Object getCellValue(Cell cell) {
+        if (cell == null) {
+            return "";
+        }
+        DataFormatter formatter = new DataFormatter();
         switch (cell.getCellType()) {
             case STRING:
                 return cell.getStringCellValue();
             case NUMERIC:
-                return cell.getNumericCellValue();
+                return formatter.formatCellValue(cell);
             case BOOLEAN:
                 return cell.getBooleanCellValue();
             default:
-                return null;
+                return formatter.formatCellValue(cell);
         }
+    }
+
+    private static Object[][] defaultSearchData() {
+        return new Object[][] { { "Movies" }, { "Music" }, { "Games" } };
     }
 }

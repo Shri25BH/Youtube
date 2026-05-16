@@ -1,0 +1,660 @@
+{
+    "actions": [
+        {
+            "COMMAND": null,
+            "RESPONSE": null
+        },
+        {
+            "COMMAND": "[1778934732.406][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND InitSession {\"capabilities\": {\"firstMatch\": [ {\"browserName\": \"chrome\",\"goog:chromeOptions\": {\"args\": [ \"--disable-notifications\", \"--remote-allow-origins=*\" ],\"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\"extensions\": [  ]}} ]}}",
+            "RESPONSE": "[1778934732.950][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE InitSession {\"capabilities\": {\"acceptInsecureCerts\": false,\"browserName\": \"chrome\",\"browserVersion\": \"147.0.7727.138\",\"chrome\": {\"chromedriverVersion\": \"147.0.7727.117 (474cc805edd6b22006509896c910f6b6da2427ad-refs/branch-heads/7727_111@{#4})\",\"userDataDir\": \"C:\\\\Users\\\\ajega\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir27460_528545155\"},\"fedcm:accounts\": true,\"goog:chromeOptions\": {\"debuggerAddress\": \"localhost:61383\"},\"goog:processID\": 22152,\"networkConnectionEnabled\": false,\"pageLoadStrategy\": \"normal\",\"platformName\": \"windows\",\"proxy\": {},\"setWindowRect\": true,\"strictFileInteractability\": false,\"timeouts\": {\"implicit\": 0,\"pageLoad\": 300000,\"script\": 30000},\"unhandledPromptBehavior\": \"dismiss and notify\",\"webauthn:extension:credBlob\": true,\"webauthn:extension:largeBlob\": true,\"webauthn:extension:minPinLength\": true,\"webauthn:extension:prf\": true,\"~~~\": \"...\"},\"sessionId\": \"597044be381c99e90d2acf137a7002a3\"}"
+        },
+        {
+            "COMMAND": "[1778934733.090][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND MaximizeWindow {}",
+            "RESPONSE": "[1778934733.124][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE MaximizeWindow {\"height\": 832,\"width\": 1552,\"x\": -7,\"y\": -7}"
+        },
+        {
+            "COMMAND": "[1778934733.134][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND Navigate {\"url\": \"https://www.youtube.com\"}",
+            "RESPONSE": "[1778934740.715][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE Navigate"
+        },
+        {
+            "COMMAND": "[1778934740.720][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button//*[contains(text(),'Accept all')]/ancestor::button\"}",
+            "RESPONSE": "[1778934740.878][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934740.882][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button//*[contains(text(),'I agree')]/ancestor::button\"}",
+            "RESPONSE": "[1778934740.932][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934740.936][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND Navigate {\"url\": \"https://www.youtube.com/about/\"}",
+            "RESPONSE": "[1778934745.441][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE Navigate"
+        },
+        {
+            "COMMAND": "[1778934745.448][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934745.456][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934745.988][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934745.994][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934746.515][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934746.520][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934747.047][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934747.053][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934747.579][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934747.584][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934748.113][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934748.119][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934748.635][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934748.640][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934749.163][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934749.168][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934749.693][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934749.698][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934750.221][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934750.227][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934750.750][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934750.755][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934751.278][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934751.283][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934751.794][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934751.800][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934752.321][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934752.326][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934752.850][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934752.856][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934753.376][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934753.382][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934753.903][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934753.908][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934754.431][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934754.436][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934754.958][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934754.963][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934755.487][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934755.492][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934756.010][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934756.015][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934756.536][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934756.541][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934757.056][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934757.061][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934757.582][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934757.589][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934758.109][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934758.114][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934758.635][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934758.641][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934759.160][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934759.165][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934759.688][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934759.693][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934760.217][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934760.222][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934760.743][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//*[contains(text(),'About YouTube') or contains(text(),'give everyone a voice')]\"}",
+            "RESPONSE": "[1778934760.748][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.7\"}"
+        },
+        {
+            "COMMAND": "[1778934760.760][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"tag name\",\"value\": \"body\"}",
+            "RESPONSE": "[1778934760.767][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.10\"}"
+        },
+        {
+            "COMMAND": "[1778934760.777][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND GetElementText {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.F4FCFAA6B0C18C8615A242F1DAF6AF76.e.10\"}",
+            "RESPONSE": "[1778934760.795][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE GetElementText \"How YouTube Works\\nCreators\\nCulture & Trends\\nBlog\\nAbout YouTube\\nOur mission is to give everyone a voice and show them the world.\\nWe believe that everyone deserves to have a voice, and that the world...\""
+        },
+        {
+            "COMMAND": "[1778934760.799][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND GetUrl {}",
+            "RESPONSE": "[1778934760.802][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE GetUrl \"https://about.youtube/\""
+        },
+        {
+            "COMMAND": "[1778934760.806][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND Navigate {\"url\": \"https://www.youtube.com\"}",
+            "RESPONSE": "[1778934761.990][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE Navigate"
+        },
+        {
+            "COMMAND": "[1778934761.994][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button//*[contains(text(),'Accept all')]/ancestor::button\"}",
+            "RESPONSE": "[1778934762.117][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934762.120][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button//*[contains(text(),'I agree')]/ancestor::button\"}",
+            "RESPONSE": "[1778934762.157][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934762.159][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"tag name\",\"value\": \"body\"}",
+            "RESPONSE": "[1778934762.168][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3616DCBD88B0DBAF5767A6A522A39D73.e.30\"}"
+        },
+        {
+            "COMMAND": "[1778934762.175][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='Movies' or contains(@href,'/movies') or .//*[normalize-space()='Movies']]\"}",
+            "RESPONSE": "[1778934762.184][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3616DCBD88B0DBAF5767A6A522A39D73.e.38\"}"
+        },
+        {
+            "COMMAND": "[1778934762.198][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND IsElementEnabled {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3616DCBD88B0DBAF5767A6A522A39D73.e.38\"}",
+            "RESPONSE": "[1778934762.207][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE IsElementEnabled true"
+        },
+        {
+            "COMMAND": "[1778934762.221][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND IsElementEnabled {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3616DCBD88B0DBAF5767A6A522A39D73.e.38\"}",
+            "RESPONSE": "[1778934762.227][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE IsElementEnabled true"
+        },
+        {
+            "COMMAND": "[1778934762.230][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND ClickElement {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3616DCBD88B0DBAF5767A6A522A39D73.e.38\"}",
+            "RESPONSE": "[1778934762.320][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE ClickElement"
+        },
+        {
+            "COMMAND": "[1778934762.323][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"tag name\",\"value\": \"body\"}",
+            "RESPONSE": "[1778934762.329][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3616DCBD88B0DBAF5767A6A522A39D73.e.30\"}"
+        },
+        {
+            "COMMAND": "[1778934762.331][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button[contains(@aria-label,'Next') or contains(@aria-label,'right') or @id='right-arrow']\"}",
+            "RESPONSE": "[1778934762.341][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934762.344][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//ytd-grid-movie-renderer | //ytd-rich-item-renderer | //ytd-poster-renderer\"}",
+            "RESPONSE": "[1778934762.355][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934762.358][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"tag name\",\"value\": \"body\"}",
+            "RESPONSE": "[1778934762.364][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3616DCBD88B0DBAF5767A6A522A39D73.e.30\"}"
+        },
+        {
+            "COMMAND": "[1778934762.376][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND GetElementText {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3616DCBD88B0DBAF5767A6A522A39D73.e.30\"}",
+            "RESPONSE": "[1778934762.477][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE GetElementText \"IN\\nSign in\\nHome\\nShorts\\nSubscriptions\\nYou\\nHistory\\nSign in to like videos, comment, and subscribe.\\nSign in\\nExplore\\nShopping\\nMusic\\nMovies\\nShow more\\nMore from YouTube\\nYouTube Premium\\nYouTube Music\\nYouT...\""
+        },
+        {
+            "COMMAND": "[1778934762.481][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND Navigate {\"url\": \"https://www.youtube.com\"}",
+            "RESPONSE": "[1778934763.648][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE Navigate"
+        },
+        {
+            "COMMAND": "[1778934763.651][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button//*[contains(text(),'Accept all')]/ancestor::button\"}",
+            "RESPONSE": "[1778934763.762][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934763.764][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button//*[contains(text(),'I agree')]/ancestor::button\"}",
+            "RESPONSE": "[1778934763.792][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934763.795][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"tag name\",\"value\": \"body\"}",
+            "RESPONSE": "[1778934763.804][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.47\"}"
+        },
+        {
+            "COMMAND": "[1778934763.807][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='Music' or contains(@href,'/music') or .//*[normalize-space()='Music']]\"}",
+            "RESPONSE": "[1778934763.818][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.56\"}"
+        },
+        {
+            "COMMAND": "[1778934763.857][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND IsElementEnabled {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.56\"}",
+            "RESPONSE": "[1778934763.865][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE IsElementEnabled true"
+        },
+        {
+            "COMMAND": "[1778934763.878][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND IsElementEnabled {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.56\"}",
+            "RESPONSE": "[1778934763.882][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE IsElementEnabled true"
+        },
+        {
+            "COMMAND": "[1778934763.884][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND ClickElement {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.56\"}",
+            "RESPONSE": "[1778934763.948][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE ClickElement"
+        },
+        {
+            "COMMAND": "[1778934763.951][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"tag name\",\"value\": \"body\"}",
+            "RESPONSE": "[1778934763.957][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.47\"}"
+        },
+        {
+            "COMMAND": "[1778934763.960][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//ytd-rich-item-renderer | //ytd-compact-station-renderer | //ytd-playlist-renderer\"}",
+            "RESPONSE": "[1778934763.968][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934764.480][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//ytd-rich-item-renderer | //ytd-compact-station-renderer | //ytd-playlist-renderer\"}",
+            "RESPONSE": "[1778934764.487][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934765.003][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//ytd-rich-item-renderer | //ytd-compact-station-renderer | //ytd-playlist-renderer\"}",
+            "RESPONSE": "[1778934765.306][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [ {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.67\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.68\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.69\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.70\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.71\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.72\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.73\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.74\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.75\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.76\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.77\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.78\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.79\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.80\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.81\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.82\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.83\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.84\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.85\"}, \"...\" ]"
+        },
+        {
+            "COMMAND": "[1778934765.313][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//ytd-rich-item-renderer | //ytd-compact-station-renderer | //ytd-playlist-renderer\"}",
+            "RESPONSE": "[1778934765.348][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [ {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.67\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.68\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.69\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.70\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.71\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.72\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.73\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.74\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.75\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.76\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.77\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.78\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.79\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.80\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.81\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.82\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.83\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.84\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.85\"}, \"...\" ]"
+        },
+        {
+            "COMMAND": "[1778934765.353][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND GetElementText {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.3AE4928E9ED59FA421F3CE7A6D3F801C.e.67\"}",
+            "RESPONSE": "[1778934765.370][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE GetElementText \"50 songs\\nBollywood Hitlist\\nBest of the best from the latest. 'Nuff said.\""
+        },
+        {
+            "COMMAND": "[1778934765.373][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND Navigate {\"url\": \"https://www.youtube.com\"}",
+            "RESPONSE": "[1778934778.997][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE Navigate"
+        },
+        {
+            "COMMAND": "[1778934778.999][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button//*[contains(text(),'Accept all')]/ancestor::button\"}",
+            "RESPONSE": "[1778934779.090][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934779.092][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button//*[contains(text(),'I agree')]/ancestor::button\"}",
+            "RESPONSE": "[1778934779.105][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934779.108][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"tag name\",\"value\": \"body\"}",
+            "RESPONSE": "[1778934779.115][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.A67C8004ACFC48ACF4BADE1993B71109.e.215\"}"
+        },
+        {
+            "COMMAND": "[1778934779.117][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934779.126][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934779.646][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934779.653][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934780.158][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934780.164][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934780.672][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934780.679][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934781.192][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934781.199][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934781.706][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934781.712][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934782.219][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934782.226][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934782.731][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934782.736][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934783.241][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934783.248][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934783.751][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934783.757][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934784.260][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934784.267][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934784.786][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934784.794][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934785.301][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934785.310][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934785.813][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934785.821][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934786.325][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934786.331][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934786.844][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934786.849][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934787.361][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934787.367][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934787.884][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934787.889][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934788.406][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934788.412][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934788.923][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934788.929][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934789.443][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934789.449][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934789.961][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934789.966][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934790.477][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934790.483][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934790.998][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934791.003][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934791.520][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934791.526][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934792.042][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934792.048][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934792.564][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934792.570][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934793.085][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934793.091][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934793.603][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934793.609][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934794.121][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934794.127][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}(Session info: chrome=147.0.7727.138)"
+        },
+        {
+            "COMMAND": "[1778934794.130][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//tp-yt-paper-item//*[normalize-space()='Show more']/ancestor::tp-yt-paper-item\"}",
+            "RESPONSE": "[1778934794.138][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.A67C8004ACFC48ACF4BADE1993B71109.e.216\"}"
+        },
+        {
+            "COMMAND": "[1778934794.176][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND IsElementEnabled {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.A67C8004ACFC48ACF4BADE1993B71109.e.216\"}",
+            "RESPONSE": "[1778934794.182][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE IsElementEnabled true"
+        },
+        {
+            "COMMAND": "[1778934794.193][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND IsElementEnabled {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.A67C8004ACFC48ACF4BADE1993B71109.e.216\"}",
+            "RESPONSE": "[1778934794.198][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE IsElementEnabled true"
+        },
+        {
+            "COMMAND": "[1778934794.199][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND ClickElement {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.A67C8004ACFC48ACF4BADE1993B71109.e.216\"}",
+            "RESPONSE": "[1778934794.278][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE ClickElement"
+        },
+        {
+            "COMMAND": "[1778934794.281][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[@title='News' or contains(@href,'/news') or .//*[normalize-space()='News']]\"}",
+            "RESPONSE": "[1778934794.290][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.A67C8004ACFC48ACF4BADE1993B71109.e.235\"}"
+        },
+        {
+            "COMMAND": "[1778934794.316][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND IsElementEnabled {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.A67C8004ACFC48ACF4BADE1993B71109.e.235\"}",
+            "RESPONSE": "[1778934794.322][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE IsElementEnabled true"
+        },
+        {
+            "COMMAND": "[1778934794.332][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND IsElementEnabled {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.A67C8004ACFC48ACF4BADE1993B71109.e.235\"}",
+            "RESPONSE": "[1778934794.337][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE IsElementEnabled true"
+        },
+        {
+            "COMMAND": "[1778934794.339][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND ClickElement {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.A67C8004ACFC48ACF4BADE1993B71109.e.235\"}",
+            "RESPONSE": "[1778934794.402][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE ClickElement"
+        },
+        {
+            "COMMAND": "[1778934794.404][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"tag name\",\"value\": \"body\"}",
+            "RESPONSE": "[1778934794.410][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.A67C8004ACFC48ACF4BADE1993B71109.e.215\"}"
+        },
+        {
+            "COMMAND": "[1778934794.412][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//ytd-rich-item-renderer | //ytd-video-renderer\"}",
+            "RESPONSE": "[1778934794.425][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934794.427][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"tag name\",\"value\": \"body\"}",
+            "RESPONSE": "[1778934794.434][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.A67C8004ACFC48ACF4BADE1993B71109.e.215\"}"
+        },
+        {
+            "COMMAND": "[1778934794.444][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND GetElementText {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.A67C8004ACFC48ACF4BADE1993B71109.e.215\"}",
+            "RESPONSE": "[1778934794.556][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE GetElementText \"IN\\nSign in\\nHome\\nShorts\\nSubscriptions\\nYou\\nHistory\\nSign in to like videos, comment, and subscribe.\\nSign in\\nExplore\\nShopping\\nMusic\\nMovies\\nLive\\nGaming\\nNews\\nSports\\nCourses\\nFashion & Beauty\\nPodcasts\\nPlay...\""
+        },
+        {
+            "COMMAND": "[1778934794.570][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND Navigate {\"url\": \"https://www.youtube.com\"}",
+            "RESPONSE": "[1778934796.002][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE Navigate"
+        },
+        {
+            "COMMAND": "[1778934796.004][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button//*[contains(text(),'Accept all')]/ancestor::button\"}",
+            "RESPONSE": "[1778934796.103][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934796.106][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button//*[contains(text(),'I agree')]/ancestor::button\"}",
+            "RESPONSE": "[1778934796.171][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934796.173][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"tag name\",\"value\": \"body\"}",
+            "RESPONSE": "[1778934796.190][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.FE4E0F988A417E358DA249C57B999947.e.252\"}"
+        },
+        {
+            "COMMAND": "[1778934796.193][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"css selector\",\"value\": \"*[name='search_query']\"}",
+            "RESPONSE": "[1778934796.204][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.FE4E0F988A417E358DA249C57B999947.e.244\"}"
+        },
+        {
+            "COMMAND": "[1778934796.216][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND IsElementEnabled {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.FE4E0F988A417E358DA249C57B999947.e.244\"}",
+            "RESPONSE": "[1778934796.221][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE IsElementEnabled true"
+        },
+        {
+            "COMMAND": "[1778934796.224][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND ClearElement {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.FE4E0F988A417E358DA249C57B999947.e.244\"}",
+            "RESPONSE": "[1778934796.258][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE ClearElement"
+        },
+        {
+            "COMMAND": "[1778934796.262][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND TypeElement {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.FE4E0F988A417E358DA249C57B999947.e.244\",\"text\": \"Movies\",\"value\": [ \"M\", \"o\", \"v\", \"i\", \"e\", \"s\" ]}",
+            "RESPONSE": "[1778934796.328][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE TypeElement"
+        },
+        {
+            "COMMAND": "[1778934796.331][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"css selector\",\"value\": \"*[name='search_query']\"}",
+            "RESPONSE": "[1778934796.338][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.FE4E0F988A417E358DA249C57B999947.e.244\"}"
+        },
+        {
+            "COMMAND": "[1778934796.344][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND TypeElement {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.FE4E0F988A417E358DA249C57B999947.e.244\",\"text\": \"\ue007\",\"value\": [ \"\ue007\" ]}",
+            "RESPONSE": "[1778934796.390][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE TypeElement"
+        },
+        {
+            "COMMAND": "[1778934796.393][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND GetUrl {}",
+            "RESPONSE": "[1778934796.399][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE GetUrl \"https://www.youtube.com/results?search_query=Movies\""
+        },
+        {
+            "COMMAND": "[1778934796.401][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934796.417][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934796.425][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934796.438][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934796.445][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934796.456][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934796.464][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934796.476][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934796.485][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934796.497][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934796.508][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934796.522][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934796.532][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND Navigate {\"url\": \"https://www.youtube.com\"}",
+            "RESPONSE": "[1778934797.903][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE Navigate"
+        },
+        {
+            "COMMAND": "[1778934797.906][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button//*[contains(text(),'Accept all')]/ancestor::button\"}",
+            "RESPONSE": "[1778934797.941][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934797.943][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button//*[contains(text(),'I agree')]/ancestor::button\"}",
+            "RESPONSE": "[1778934797.983][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934797.985][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"tag name\",\"value\": \"body\"}",
+            "RESPONSE": "[1778934798.051][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.B0ED160F10041658C6586BDA1C61BC8C.e.272\"}"
+        },
+        {
+            "COMMAND": "[1778934798.053][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"css selector\",\"value\": \"*[name='search_query']\"}",
+            "RESPONSE": "[1778934798.060][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.B0ED160F10041658C6586BDA1C61BC8C.e.263\"}"
+        },
+        {
+            "COMMAND": "[1778934798.076][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND IsElementEnabled {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.B0ED160F10041658C6586BDA1C61BC8C.e.263\"}",
+            "RESPONSE": "[1778934798.082][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE IsElementEnabled true"
+        },
+        {
+            "COMMAND": "[1778934798.085][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND ClearElement {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.B0ED160F10041658C6586BDA1C61BC8C.e.263\"}",
+            "RESPONSE": "[1778934798.105][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE ClearElement"
+        },
+        {
+            "COMMAND": "[1778934798.107][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND TypeElement {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.B0ED160F10041658C6586BDA1C61BC8C.e.263\",\"text\": \"Music\",\"value\": [ \"M\", \"u\", \"s\", \"i\", \"c\" ]}",
+            "RESPONSE": "[1778934798.152][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE TypeElement"
+        },
+        {
+            "COMMAND": "[1778934798.154][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"css selector\",\"value\": \"*[name='search_query']\"}",
+            "RESPONSE": "[1778934798.185][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.B0ED160F10041658C6586BDA1C61BC8C.e.263\"}"
+        },
+        {
+            "COMMAND": "[1778934798.187][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND TypeElement {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.B0ED160F10041658C6586BDA1C61BC8C.e.263\",\"text\": \"\ue007\",\"value\": [ \"\ue007\" ]}",
+            "RESPONSE": "[1778934798.230][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE TypeElement"
+        },
+        {
+            "COMMAND": "[1778934798.234][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND GetUrl {}",
+            "RESPONSE": "[1778934798.240][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE GetUrl \"https://www.youtube.com/results?search_query=Music\""
+        },
+        {
+            "COMMAND": "[1778934798.242][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934798.258][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934798.284][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934798.303][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934798.310][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934798.321][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934798.327][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934798.338][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934798.348][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934798.358][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934798.366][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934798.375][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934798.383][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND Navigate {\"url\": \"https://www.youtube.com\"}",
+            "RESPONSE": "[1778934799.706][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE Navigate"
+        },
+        {
+            "COMMAND": "[1778934799.709][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button//*[contains(text(),'Accept all')]/ancestor::button\"}",
+            "RESPONSE": "[1778934799.756][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934799.758][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//button//*[contains(text(),'I agree')]/ancestor::button\"}",
+            "RESPONSE": "[1778934799.766][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934799.768][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"tag name\",\"value\": \"body\"}",
+            "RESPONSE": "[1778934799.801][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.EBBE37833DFEE075D31504901CDD5618.e.285\"}"
+        },
+        {
+            "COMMAND": "[1778934799.803][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"css selector\",\"value\": \"*[name='search_query']\"}",
+            "RESPONSE": "[1778934799.841][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.EBBE37833DFEE075D31504901CDD5618.e.284\"}"
+        },
+        {
+            "COMMAND": "[1778934799.852][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND IsElementEnabled {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.EBBE37833DFEE075D31504901CDD5618.e.284\"}",
+            "RESPONSE": "[1778934799.859][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE IsElementEnabled true"
+        },
+        {
+            "COMMAND": "[1778934799.861][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND ClearElement {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.EBBE37833DFEE075D31504901CDD5618.e.284\"}",
+            "RESPONSE": "[1778934799.882][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE ClearElement"
+        },
+        {
+            "COMMAND": "[1778934799.884][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND TypeElement {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.EBBE37833DFEE075D31504901CDD5618.e.284\",\"text\": \"Games\",\"value\": [ \"G\", \"a\", \"m\", \"e\", \"s\" ]}",
+            "RESPONSE": "[1778934799.937][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE TypeElement"
+        },
+        {
+            "COMMAND": "[1778934799.939][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElement {\"using\": \"css selector\",\"value\": \"*[name='search_query']\"}",
+            "RESPONSE": "[1778934799.944][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.EBBE37833DFEE075D31504901CDD5618.e.284\"}"
+        },
+        {
+            "COMMAND": "[1778934799.947][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND TypeElement {\"id\": \"f.96A3F5A420AC8FE9713A114C854331A8.d.EBBE37833DFEE075D31504901CDD5618.e.284\",\"text\": \"\ue007\",\"value\": [ \"\ue007\" ]}",
+            "RESPONSE": "[1778934799.987][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE TypeElement"
+        },
+        {
+            "COMMAND": "[1778934799.989][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND GetUrl {}",
+            "RESPONSE": "[1778934799.992][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE GetUrl \"https://www.youtube.com/results?search_query=Games\""
+        },
+        {
+            "COMMAND": "[1778934799.994][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934800.004][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934800.011][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934800.021][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934800.029][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934800.038][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934800.046][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934800.056][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934800.062][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934800.072][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        },
+        {
+            "COMMAND": "[1778934800.079][INFO]: [597044be381c99e90d2acf137a7002a3] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//*[contains(translate(text(),'VIEWS','views'),'views')]\"}",
+            "RESPONSE": "[1778934800.089][INFO]: [597044be381c99e90d2acf137a7002a3] RESPONSE FindElements [  ]"
+        }
+    ]
+}
